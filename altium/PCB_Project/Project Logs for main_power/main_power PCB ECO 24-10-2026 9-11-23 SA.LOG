@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=12V Pin=J11-1
+Change Component Designator: OldDesignator= NewDesignator=C17
+Change Component Designator: OldDesignator=3 NewDesignator=J2
+Added Pin To Net: NetName=GND Pin=J11-1

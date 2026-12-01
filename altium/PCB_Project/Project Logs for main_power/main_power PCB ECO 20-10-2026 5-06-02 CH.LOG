@@ -1,0 +1,80 @@
+Change Component Designator: OldDesignator=J11 NewDesignator=J17
+Change Component Designator: OldDesignator=J12 NewDesignator=J18
+Change Component Designator: OldDesignator=J13 NewDesignator=J19
+Change Component Designator: OldDesignator=J14 NewDesignator=J20
+Change Component Designator: OldDesignator=J15 NewDesignator=J21
+Change Component Designator: OldDesignator=J16 NewDesignator=J22
+Change Component Designator: OldDesignator=J17 NewDesignator=J23
+Change Component Designator: OldDesignator=J18 NewDesignator=J24
+Change Component Designator: OldDesignator=J19 NewDesignator=J25
+Added Component: Designator=J11(HARWIN_M20-9730446)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/M20-9730446/Harwin/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Harwin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "M20-9730446"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/M20-9730446/Harwin/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J12(header 2.54mm 1x3)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/M20-9990346/Harwin/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Harwin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "M20-9990346"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/M20-9990346/Harwin/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J13(header 2.54mm 1x3)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/M20-9990346/Harwin/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Harwin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "M20-9990346"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/M20-9990346/Harwin/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J14(HARWIN_M20-9730446)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/M20-9730446/Harwin/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Harwin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "M20-9730446"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/M20-9730446/Harwin/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J15(header 2.54mm 1x3)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/M20-9990346/Harwin/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Harwin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "M20-9990346"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/M20-9990346/Harwin/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J16(header 2.54mm 1x3)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/M20-9990346/Harwin/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Harwin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "M20-9990346"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/M20-9990346/Harwin/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=12V Pin=J11-1
+Added Pin To Net: NetName=PWM_0 Pin=J11-2
+Added Pin To Net: NetName=PWM_1 Pin=J11-3
+Added Pin To Net: NetName=PWM_2 Pin=J11-4
+Added Pin To Net: NetName=PWM_3 Pin=J12-1
+Added Pin To Net: NetName=PWM_4 Pin=J12-2
+Added Pin To Net: NetName=PWM_5 Pin=J12-3
+Added Pin To Net: NetName=PWM_6 Pin=J13-1
+Added Pin To Net: NetName=PWM_7 Pin=J13-2
+Added Pin To Net: NetName=PWM_8 Pin=J13-3
+Added Pin To Net: NetName=GND Pin=J14-1
+Added Pin To Net: NetName=PWM_9 Pin=J14-2
+Added Pin To Net: NetName=PWM_10 Pin=J14-3
+Added Pin To Net: NetName=PWM_11 Pin=J14-4
+Added Pin To Net: NetName=PWM_12 Pin=J15-1
+Added Pin To Net: NetName=PWM_13 Pin=J15-2
+Added Pin To Net: NetName=PWM_14 Pin=J15-3
+Added Pin To Net: NetName=PWM_15 Pin=J16-1
+Added Pin To Net: NetName=PWM_16 Pin=J16-2
+Added Pin To Net: NetName=PWM_17 Pin=J16-3
+Added Member To Class: ClassName=U_main_power_2 Member=Component J11 header_2.54_1x4
+Added Member To Class: ClassName=U_main_power_2 Member=Component J12 header 2.54mm 1x3
+Added Member To Class: ClassName=U_main_power_2 Member=Component J13 header 2.54mm 1x3
+Added Member To Class: ClassName=U_main_power_2 Member=Component J14 header_2.54_1x4
+Added Member To Class: ClassName=U_main_power_2 Member=Component J15 header 2.54mm 1x3
+Added Member To Class: ClassName=U_main_power_2 Member=Component J16 header 2.54mm 1x3
+Added Room: Name=U_main_power
+Added Room: Name=U_main_power_2
+Added Room: Name=U_main_power_3

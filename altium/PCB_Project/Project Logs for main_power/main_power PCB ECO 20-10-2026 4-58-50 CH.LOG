@@ -1,0 +1,43 @@
+Removed Pin From Net: NetName=GND Pin=Buck4-1
+Removed Pin From Net: NetName=12V Pin=Buck4-5
+Removed Pin From Net: NetName=12V Pin=J11-1
+Removed Pin From Net: NetName=PWM_0 Pin=J11-2
+Removed Pin From Net: NetName=PWM_1 Pin=J11-3
+Removed Pin From Net: NetName=PWM_2 Pin=J11-4
+Removed Pin From Net: NetName=PWM_3 Pin=J11-5
+Removed Pin From Net: NetName=PWM_4 Pin=J11-6
+Removed Pin From Net: NetName=PWM_5 Pin=J11-7
+Removed Pin From Net: NetName=PWM_6 Pin=J11-8
+Removed Pin From Net: NetName=PWM_7 Pin=J11-9
+Removed Pin From Net: NetName=PWM_8 Pin=J11-10
+Removed Pin From Net: NetName=GND Pin=J12-1
+Removed Pin From Net: NetName=PWM_9 Pin=J12-2
+Removed Pin From Net: NetName=PWM_10 Pin=J12-3
+Removed Pin From Net: NetName=PWM_11 Pin=J12-4
+Removed Pin From Net: NetName=PWM_12 Pin=J12-5
+Removed Pin From Net: NetName=PWM_13 Pin=J12-6
+Removed Pin From Net: NetName=PWM_14 Pin=J12-7
+Removed Pin From Net: NetName=PWM_15 Pin=J12-8
+Removed Pin From Net: NetName=PWM_16 Pin=J12-9
+Removed Pin From Net: NetName=PWM_17 Pin=J12-10
+Removed Member From Class: ClassName=U_main_power_2 Member=Buck4
+Removed Member From Class: ClassName=U_main_power_2 Member=J11
+Removed Member From Class: ClassName=U_main_power_2 Member=J12
+Change Component Designator: OldDesignator=J13 NewDesignator=J17
+Change Component Designator: OldDesignator=J14 NewDesignator=J18
+Change Component Designator: OldDesignator=J15 NewDesignator=J19
+Change Component Designator: OldDesignator=J16 NewDesignator=J20
+Change Component Designator: OldDesignator=J17 NewDesignator=J21
+Change Component Designator: OldDesignator=J18 NewDesignator=J22
+Change Component Designator: OldDesignator=J19 NewDesignator=J23
+Change Component Designator: OldDesignator=J20 NewDesignator=J24
+Change Component Designator: OldDesignator=J21 NewDesignator=J25
+Added Pin To Net: NetName=NetD4_1 Pin=D4-1
+Added Pin To Net: NetName=NetD4_1 Pin=L4-1
+Added Net: Name=NetD4_1
+Added Pin To Net: NetName=NetR7_2 Pin=R7-2
+Added Pin To Net: NetName=NetR7_2 Pin=R8-2
+Added Net: Name=NetR7_2
+Added Room: Name=U_main_power
+Added Room: Name=U_main_power_2
+Added Room: Name=U_main_power_3

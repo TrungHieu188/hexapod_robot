@@ -1,0 +1,18 @@
+Removed Member From Class: ClassName=U_main_power_2 Member=J20
+Removed Member From Class: ClassName=U_main_power_2 Member=J21
+Removed Member From Class: ClassName=U_main_power_2 Member=J22
+Removed Member From Class: ClassName=U_main_power_2 Member=J23
+Removed Member From Class: ClassName=U_main_power_2 Member=J24
+Removed Member From Class: ClassName=U_main_power_2 Member=J25
+Added Member To Class: ClassName=U_main_power_2 Member=Component J11 header_2.54_1x4
+Added Member To Class: ClassName=U_main_power_2 Member=Component J12 header 2.54mm 1x3
+Added Member To Class: ClassName=U_main_power_2 Member=Component J13 header 2.54mm 1x3
+Added Member To Class: ClassName=U_main_power_2 Member=Component J14 header_2.54_1x4
+Added Member To Class: ClassName=U_main_power_2 Member=Component J15 header 2.54mm 1x3
+Added Member To Class: ClassName=U_main_power_2 Member=Component J16 header 2.54mm 1x3
+Added Member To Class: ClassName=U_main_power_3 Member=Component J17 header 2.54mm 1x3
+Added Member To Class: ClassName=U_main_power_3 Member=Component J18 header 2.54mm 1x3
+Added Member To Class: ClassName=U_main_power_3 Member=Component J19 header 2.54mm 1x3
+Added Room: Name=U_main_power
+Added Room: Name=U_main_power_2
+Added Room: Name=U_main_power_3

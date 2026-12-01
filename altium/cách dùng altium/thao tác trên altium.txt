@@ -1,0 +1,81 @@
+++SCHEMATIC
++LẤY NHIỀU LINH KIỆN GIỐNG NHAU: 
+nháy đúp vào linh kiện để lấy nhiều linh kiện giống nhau
+hoặc để nhân bản linh kiện có sẵn, chọn vùng linh kiện muốn nhân đôi sau đó nhất shift, hoặc ctrl C ctrl V
++XOAY LINH KIỆN:
+-giữ linh kiện + space
++ĐI DÂY
+-P + W
+-ấn chuột phải để thoát đi dây
+-backspace để xóa dây vừa đi
+-View+grid+set snapp grid để duy chuyển linh kiện mượt hơn
++ĐỔI MM SANG MIL
+-chuột phải + preference + schematic + general + MIL
++ĐẶT NET LABEL
+-P + N + TAB 
++ĐẶT TÊN HÀNG LOẠT CHÂN VI ĐIỀU KHIỂN
+ - nối đường thẳng vuông góc cắt tất cả các chân
+-lấy đường vừa nối kéo nó ra 
+-sau đó xóa
++ĐÁNH DẤU CÁC CHÂN KHOOGN SỬ DỤNG 
+ - P + V + N
++TỰ ĐỘNG ĐÁNH SỐ LINH KIỆN
+ - T + A + A + update + accept + excute hoặc T + A + N
++CĂN LỀ
+ - A + T, A + B, A + R, A + L
+ +CHUYỂN SCHEMATIC SANG PCB
+ - D + U
+++TẠO THƯ VIỆN
++schematic
+-ấn P + P để vẽ chân linh kiện (lưu ý chiều dấu chấm là chiều nối dây)
++pcb
+-ấn P + P để vẽ PAD
+-sau đó chỉnh thông số lỗ, và thông số đồng
+-cach nhân bản pad là ctrl c, sau đó vừa nhấn ctr v sau đó rê chuột chọn vị trí đặt
+-chỉnh khoảng cách các chân bằng grid + set snap grid (G)
+-Shift C để xóa measure
++link schematic và pcb
+-bằng cách vào chọn linh kiện trong phần schematic đã tạo, sau đó ấn add footprint rồi chọn đường dẫn đến PCB đã tạo ấn ok
+-sau đó compile rồi kiểm lỗi
+-xuất file
+++SCHEMATIC
++gộp tất cả vào cùng 1 file schematic
+-D + Y (để đặt các khối schematic vào schematic chính)
+-giữ ctrl sau đó ấn vào khối schemtatic sẽ tự động chuyển qua khối đó
+-project + project option + option + global(net identifier scope) + allow port to net name(netlist options)
++check lỗi schematic(no driving source và off grid thì khoogn quan tâm)
+-C + C
+++PCB
++update lên PCB
+-ấn chuột phải vào project thêm pcb vào project ctrl s
+-sau đó ấn D U để update từ schematic lên PCB
+-validate change để kiểm lỗi sau đó ấn excute change để áp dụng
+-ấn 3 để chuyển 3D, ấn 0 để quay lại bình thường, 9, 8, giữ shift để xoay board 3d
+-không cần quan tâm lỗi add to class member
+-Q để chuyển đổi đơn vị
++sắp xếp linh kiện
+-chọn các linh kiện cần sắp xếp rồi ấn T + O + L để sắp xếp linh kiện theo room hình chữ nhật
+-search recommended layout nếu là module có sẵn để tham khảo giúp dễ layout hơn
+-sắp xếp chiều linh kiện theo schematic
+-chia đôi màn hình bằng cách chuột phải vào thanh taskbar của PCb rồi ấn spilit vertical
+-để chọn linh kiện nhanh click linh kiện schematic sẽ tự chọn linh kiện pcb: chọn linh kiện bên schemtic + tool cross select mode
+-để tự kéo linh kiện: chọn linh kiện schemtic sau đó click vào pcb rồi tool + component placement + reposition
+-tạo phím nóng tự kéo linh kiện: chọn linh kiện schemtic sau đó click vào pcb + tool + component placement + rê chuột vào component placement + giữ ctrl click chuột trái sau đó chỉnh phím nóng ở primary
+-check rule liên tục tool + preference + general + pcb editor + DRC online
+-khi thay đổi linh kiện schematic phải update lên pcb (xóa linh kiện rôi mới update sau đó thay linh kiện update thêm lần nữa khoogn được vừa xóa vừa sửa 1 lần)
+-có thể thay đổi dây với GPIO hoặc các ngoại vi để dễ đi dây hơn
++đặt rule
+-chia class: design + class + netclasses + chuột phải tạo class rồi đặt tên + thêm các dây vào cùng 1 class
+-design + rule + đạo các width và đặt tên cho các width sau đó chỉnh where the object matches thành net class rồi chỉnh class muốn áp dụng rule sau đó chỉnh độ rộng with với dây power là 0.4 0.6 0.8, dây signal là 0.35
+-clearance 0.254
+- hole size 0.4, via size = 0.8
+-ấn T -M để mất đường sọc sau déign rule check
+-nên vẽ PCB trước rồi mới mô phỏng mạch thật
+-ấn T + E add all force tedrop OK để bo góc chân linh kiện
+-phủ via dùng rule mask solder mask expansion new rule sửa all thành query rồi ghi IsVia tick vào tented(nhớ là chỉnh trong cái rule vừa tạo)
+-phủ đồng toàn pad vào rule + plane 
+-cắt bỏ phần không muốn phủ đồng dùng place + polygon pour cutout rồi khoanh vùng phần cần bỏ sau đó repour lại
+-ghi chữ chuyển qua top over play chọn P S tab cỡ chữ 35mil độ dày 8mil
+
+
+

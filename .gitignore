@@ -1,0 +1,14 @@
+**/Debug/
+**/Release/
+**/build/
+**/Objects/
+**/Listings/
+*.o
+*.d
+*.elf
+*.axf
+*.bin
+*.hex
+~$*
+History/
+__Previews/

@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: H:\altium\hexapod\PCB_Project\main_power.PcbDoc
+LayersSetName=Top_Bot_Plated_Thru_Holes|DrillFile=main_power-plated.txt|DrillLayers=gtl,gbl
+LayersSetName=Top_Bot_NonPlated_Thru_Holes|DrillFile=main_power-nonplated.txt|DrillLayers=gtl,gbl

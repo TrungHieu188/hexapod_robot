@@ -1,0 +1,4 @@
+Record=TopLevelDocument|FileName=power.SchDoc|SheetNumber=1
+Record=SheetSymbol|SourceDocument=power.SchDoc|Designator=U_main_power|SchDesignator=U_main_power|FileName=main_power.SchDoc|SheetNumber=2|SymbolType=Normal|RawFileName=main_power.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=power.SchDoc|Designator=U_main_power_2|SchDesignator=U_main_power_2|FileName=main_power_2.SchDoc|SheetNumber=3|SymbolType=Normal|RawFileName=main_power_2.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=power.SchDoc|Designator=U_main_power_3|SchDesignator=U_main_power_3|FileName=main_power_3.SchDoc|SheetNumber=4|SymbolType=Normal|RawFileName=main_power_3.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 

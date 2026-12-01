@@ -1,0 +1,172 @@
+Board Information Report
+Filename     : H:\altium\hexapod\PCB_Project\main_power.PcbDoc
+Date         : 24/10/2026
+Time         : 10:50:51 SA
+Time Elapsed : 00:00:01
+
+General
+    Board Size, 100mmx100mm
+    Components on board, 85
+count : 2
+
+Routing Information
+    Routing completion, 50,00%
+    Connections, 176
+    Connections routed, 88
+    Connections remaining, 88
+count : 4
+
+Layer, Arcs, Pads, Vias, Tracks, Texts, Fills, Regions, ComponentBodies
+    Top Layer, 0, 132, 0, 408, 0, 0, 6, 0
+    Bottom Layer, 0, 0, 0, 8, 0, 0, 0, 0
+    Mechanical 1, 0, 0, 0, 0, 0, 0, 0, 18
+    Mechanical 13, 42, 0, 0, 330, 0, 0, 0, 46
+    Mechanical 15, 0, 0, 0, 384, 0, 0, 6, 0
+    Multi-Layer, 0, 92, 62, 0, 0, 0, 1, 0
+    Top Paste, 0, 0, 0, 0, 0, 0, 24, 0
+    Top Overlay, 42, 0, 0, 449, 170, 0, 0, 0
+    Top Solder, 0, 0, 0, 0, 0, 0, 6, 0
+    Bottom Solder, 0, 0, 0, 0, 0, 0, 0, 0
+    Bottom Overlay, 0, 0, 0, 0, 0, 0, 0, 0
+    Bottom Paste, 0, 0, 0, 0, 0, 0, 0, 0
+    Drill Guide, 0, 0, 0, 0, 0, 0, 0, 0
+    Keep-Out Layer, 0, 0, 0, 4, 0, 0, 0, 0
+    Drill Drawing, 0, 0, 0, 0, 0, 0, 0, 0
+count : 15
+
+Drill Pairs, Vias
+    Top Layer - Bottom Layer, 62
+count : 1
+
+Layer, Sq.In., Sq.MM., Percent of layer
+    Top Layer, 3,468, 2237,256, 22%
+    Bottom Layer, 0,562, 362,492, 4%
+count : 2
+
+Non-Plated Hole Size, Pads, Vias
+    3.2mm, 4, 0
+count : 1
+
+Plated Hole Size, Pads, Vias
+    0mm, 132, 0
+    0.3mm, 0, 6
+    0.7mm, 12, 0
+    0.8mm, 0, 56
+    1.07mm, 74, 0
+    1.3mm, 2, 0
+count : 6
+
+Non-Plated Slot Size / Length, Pads
+count : 0
+
+Plated Slot Size / Length, Pads
+count : 0
+
+Non-Plated Square Hole Size, Pads
+count : 0
+
+Plated Square Hole Size, Pads
+count : 0
+
+Top Layer Annular Ring Size, Count
+    0.3mm, 6
+    0.508mm, 12
+    0.535mm, 74
+    0.7mm, 56
+    1.24mm, 2
+    3.8mm, 4
+count : 6
+
+Mid Layer Annular Ring Size, Count
+    0.3mm, 6
+    0.508mm, 12
+    0.535mm, 74
+    0.7mm, 56
+    1.24mm, 2
+    3.8mm, 4
+count : 6
+
+Bottom Layer Annular Ring Size, Count
+    0.3mm, 6
+    0.508mm, 12
+    0.535mm, 74
+    0.7mm, 56
+    1.24mm, 2
+    3.8mm, 4
+count : 6
+
+Pad Solder Mask, Count
+    0mm, 6
+    0.1016mm, 204
+    0.102mm, 14
+count : 3
+
+Pad Paste Mask, Count
+    -2mm, 6
+    0mm, 218
+count : 2
+
+Pad Pwr/Gnd Expansion, Count
+    0.508mm, 224
+count : 1
+
+Pad Relief Conductor Width, Count
+    0.254mm, 224
+count : 1
+
+Pad Relief Air Gap, Count
+    0.254mm, 224
+count : 1
+
+Pad Relief Entries, Count
+    4, 224
+count : 1
+
+Via Solder Mask, Count
+    0.1016mm, 62
+count : 1
+
+Via Pwr/Gnd Expansion, Count
+    0.508mm, 62
+count : 1
+
+Track Width, Count
+    0.05mm, 408
+    0.1mm, 66
+    0.127mm, 498
+    0.1778mm, 36
+    0.2mm, 144
+    0.254mm, 11
+    0.3048mm, 4
+    0.4mm, 115
+    1.5mm, 301
+count : 9
+
+Arc Line Width, Count
+    0.2mm, 84
+count : 1
+
+Arc Radius, Count
+    0.1mm, 84
+count : 1
+
+Arc Degrees, Count
+    360, 84
+count : 1
+
+Text Height, Count
+    1.524mm, 170
+count : 1
+
+Text Width, Count
+    0.254mm, 170
+count : 1
+
+Net Track Width, Count
+    0.3mm, 30
+    1mm, 14
+count : 2
+
+Net Via Size, Count
+    0.8mm, 44
+count : 1

@@ -1,0 +1,13 @@
+Removed Member From Class: ClassName=U_main_power Member=R10
+Removed Member From Class: ClassName=U_main_power_2 Member=R13
+Removed Member From Class: ClassName=U_main_power_2 Member=R16
+Removed Member From Class: ClassName=U_main_power Member=R16
+Removed Member From Class: ClassName=U_main_power_2 Member=R17
+Added Member To Class: ClassName=U_main_power Member=Component R3 tro0805
+Added Member To Class: ClassName=U_main_power Member=Component R4 tro0805
+Added Member To Class: ClassName=U_main_power Member=Component R6 tro0805
+Added Member To Class: ClassName=U_main_power_2 Member=Component R7 tro0805
+Added Member To Class: ClassName=U_main_power_2 Member=Component R8 tro0805
+Added Member To Class: ClassName=U_main_power_2 Member=Component R9 tro0805
+Added Member To Class: ClassName=U_main_power_2 Member=Component R11 tro0805
+Added Member To Class: ClassName=U_main_power_2 Member=Component R12 tro0805

@@ -1,0 +1,83 @@
+Removed Pin From Net: NetName=GND Pin=Buck1-1
+Removed Pin From Net: NetName=12V Pin=Buck1-5
+Removed Pin From Net: NetName=GND Pin=Buck2-1
+Removed Pin From Net: NetName=12V Pin=Buck2-5
+Removed Pin From Net: NetName=GND Pin=Buck3-1
+Removed Pin From Net: NetName=12V Pin=Buck3-5
+Removed Pin From Net: NetName=GND Pin=Buck5-1
+Removed Pin From Net: NetName=12V Pin=Buck5-5
+Removed Pin From Net: NetName=GND Pin=Buck6-1
+Removed Pin From Net: NetName=12V Pin=Buck6-5
+Removed Member From Class: ClassName=U_main_power Member=Buck2
+Removed Member From Class: ClassName=U_main_power_2 Member=Buck3
+Removed Member From Class: ClassName=U_main_power_3 Member=Buck5
+Removed Member From Class: ClassName=U_main_power_3 Member=Buck6
+Added Pin To Net: NetName=NetD1_1 Pin=D1-1
+Added Pin To Net: NetName=NetD1_1 Pin=L1-1
+Added Net: Name=NetD1_1
+Added Pin To Net: NetName=NetD2_1 Pin=D2-1
+Added Pin To Net: NetName=NetD2_1 Pin=L2-1
+Added Net: Name=NetD2_1
+Added Pin To Net: NetName=NetD3_1 Pin=D3-1
+Added Pin To Net: NetName=NetD3_1 Pin=L3-1
+Added Net: Name=NetD3_1
+Added Pin To Net: NetName=NetD5_1 Pin=D5-1
+Added Pin To Net: NetName=NetD5_1 Pin=L5-1
+Added Net: Name=NetD5_1
+Added Pin To Net: NetName=NetD6_1 Pin=D6-1
+Added Pin To Net: NetName=NetD6_1 Pin=L6-1
+Added Net: Name=NetD6_1
+Added Pin To Net: NetName=NetR1_2 Pin=R1-2
+Added Pin To Net: NetName=NetR1_2 Pin=R2-2
+Added Net: Name=NetR1_2
+Added Pin To Net: NetName=NetR3_2 Pin=R3-2
+Added Pin To Net: NetName=NetR3_2 Pin=R4-2
+Added Net: Name=NetR3_2
+Added Pin To Net: NetName=NetR5_2 Pin=R5-2
+Added Pin To Net: NetName=NetR5_2 Pin=R6-2
+Added Net: Name=NetR5_2
+Added Pin To Net: NetName=NetR9_2 Pin=R9-2
+Added Pin To Net: NetName=NetR9_2 Pin=R10-2
+Added Net: Name=NetR9_2
+Added Pin To Net: NetName=NetR11_2 Pin=R11-2
+Added Pin To Net: NetName=NetR11_2 Pin=R12-2
+Added Net: Name=NetR11_2
+Added Member To Class: ClassName=U_main_power Member=Component C1 CAP_ALU_SMD_8mm
+Added Member To Class: ClassName=U_main_power Member=Component C2 CAP_ALU_SMD_8mm
+Added Member To Class: ClassName=U_main_power Member=Component C3 Tu 0805
+Added Member To Class: ClassName=U_main_power Member=Component C4 Tu 0805
+Added Member To Class: ClassName=U_main_power Member=Component C5 Tu 0805
+Added Member To Class: ClassName=U_main_power Member=Component C6 CAP_ALU_SMD_8mm
+Added Member To Class: ClassName=U_main_power Member=Component C7 CAP_ALU_SMD_8mm
+Added Member To Class: ClassName=U_main_power Member=Component C8 Tu 0805
+Added Member To Class: ClassName=U_main_power Member=Component C9 Tu 0805
+Added Member To Class: ClassName=U_main_power Member=Component C10 Tu 0805
+Added Member To Class: ClassName=U_main_power_2 Member=Component C11 CAP_ALU_SMD_8mm
+Added Member To Class: ClassName=U_main_power_2 Member=Component C12 CAP_ALU_SMD_8mm
+Added Member To Class: ClassName=U_main_power_2 Member=Component C13 Tu 0805
+Added Member To Class: ClassName=U_main_power_2 Member=Component C14 Tu 0805
+Added Member To Class: ClassName=U_main_power_2 Member=Component C15 Tu 0805
+Added Member To Class: ClassName=U_main_power_2 Member=Component C16 CAP_ALU_SMD_8mm
+Added Member To Class: ClassName=U_main_power_2 Member=Component C17 CAP_ALU_SMD_8mm
+Added Member To Class: ClassName=U_main_power_2 Member=Component C18 Tu 0805
+Added Member To Class: ClassName=U_main_power_2 Member=Component C19 Tu 0805
+Added Member To Class: ClassName=U_main_power_2 Member=Component C20 Tu 0805
+Added Member To Class: ClassName=U_main_power Member=Component D1 Diode Schottky SMC
+Added Member To Class: ClassName=U_main_power Member=Component D2 Diode Schottky SMC
+Added Member To Class: ClassName=U_main_power_2 Member=Component D3 Diode Schottky SMC
+Added Member To Class: ClassName=U_main_power_2 Member=Component D4 Diode Schottky SMC
+Added Member To Class: ClassName=U_main_power Member=Component L1 inductor_toroid_47uh_5a
+Added Member To Class: ClassName=U_main_power Member=Component L2 inductor_toroid_47uh_5a
+Added Member To Class: ClassName=U_main_power_2 Member=Component L3 inductor_toroid_47uh_5a
+Added Member To Class: ClassName=U_main_power_2 Member=Component L4 inductor_toroid_47uh_5a
+Added Member To Class: ClassName=U_main_power Member=Component R1 tro0805
+Added Member To Class: ClassName=U_main_power Member=Component R2 tro0805
+Added Member To Class: ClassName=U_main_power Member=Component R3 tro0805
+Added Member To Class: ClassName=U_main_power Member=Component R4 tro0805
+Added Member To Class: ClassName=U_main_power_2 Member=Component R5 tro0805
+Added Member To Class: ClassName=U_main_power_2 Member=Component R6 tro0805
+Added Member To Class: ClassName=U_main_power_2 Member=Component R7 tro0805
+Added Member To Class: ClassName=U_main_power_2 Member=Component R8 tro0805
+Added Room: Name=U_main_power
+Added Room: Name=U_main_power_2
+Added Room: Name=U_main_power_3

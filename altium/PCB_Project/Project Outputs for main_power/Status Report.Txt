@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [main_power.PrjPcb]
+   Generated File[main_power-Plated.TXT]
+   Generated File[main_power-NonPlated.TXT]
+   Generated File[main_power.LDP]
+   Generated File[main_power.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 11:30:25 SA On 27/10/2026

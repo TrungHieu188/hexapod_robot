@@ -1,0 +1,149 @@
+Change Component Designator: OldDesignator=J17 NewDesignator=J11
+Change Component Designator: OldDesignator=J18 NewDesignator=J12
+Change Component Designator: OldDesignator=J19 NewDesignator=J13
+Change Component Designator: OldDesignator=J20 NewDesignator=J14
+Change Component Designator: OldDesignator=J21 NewDesignator=J15
+Change Component Designator: OldDesignator=J22 NewDesignator=J16
+Change Component Designator: OldDesignator=J23 NewDesignator=J17
+Change Component Designator: OldDesignator=J24 NewDesignator=J18
+Change Component Designator: OldDesignator=J25 NewDesignator=J19
+Added Component: Designator=Buck1(XL4015)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/XL4015/XLSEMI/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "XLSEMI"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "XL4015"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/XL4015/XLSEMI/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Buck2(XL4015)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/XL4015/XLSEMI/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "XLSEMI"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "XL4015"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/XL4015/XLSEMI/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Buck3(XL4015)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/XL4015/XLSEMI/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "XLSEMI"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "XL4015"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/XL4015/XLSEMI/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Buck4(XL4015)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/XL4015/XLSEMI/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "XLSEMI"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "XL4015"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/XL4015/XLSEMI/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Buck5(XL4015)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/XL4015/XLSEMI/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "XLSEMI"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "XL4015"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/XL4015/XLSEMI/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Buck6(XL4015)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/XL4015/XLSEMI/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "XLSEMI"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "XL4015"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/XL4015/XLSEMI/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=Buck1-1
+Added Pin To Net: NetName=12V Pin=Buck1-5
+Added Pin To Net: NetName=GND Pin=Buck2-1
+Added Pin To Net: NetName=12V Pin=Buck2-5
+Added Pin To Net: NetName=GND Pin=Buck3-1
+Added Pin To Net: NetName=12V Pin=Buck3-5
+Added Pin To Net: NetName=GND Pin=Buck4-1
+Added Pin To Net: NetName=12V Pin=Buck4-5
+Added Pin To Net: NetName=GND Pin=Buck5-1
+Added Pin To Net: NetName=12V Pin=Buck5-5
+Added Pin To Net: NetName=GND Pin=Buck6-1
+Added Pin To Net: NetName=12V Pin=Buck6-5
+Added Pin To Net: NetName=NetBuck1_2 Pin=Buck1-2
+Added Pin To Net: NetName=NetBuck1_2 Pin=R1-2
+Added Pin To Net: NetName=NetBuck1_2 Pin=R2-2
+Added Net: Name=NetBuck1_2
+Added Pin To Net: NetName=NetBuck1_3 Pin=Buck1-3
+Added Pin To Net: NetName=NetBuck1_3 Pin=Buck1-3.1
+Added Pin To Net: NetName=NetBuck1_3 Pin=D1-1
+Added Pin To Net: NetName=NetBuck1_3 Pin=L1-1
+Added Net: Name=NetBuck1_3
+Added Pin To Net: NetName=NetBuck1_4 Pin=Buck1-4
+Added Pin To Net: NetName=NetBuck1_4 Pin=C4-2
+Added Net: Name=NetBuck1_4
+Added Pin To Net: NetName=NetBuck2_2 Pin=Buck2-2
+Added Pin To Net: NetName=NetBuck2_2 Pin=R3-2
+Added Pin To Net: NetName=NetBuck2_2 Pin=R4-2
+Added Net: Name=NetBuck2_2
+Added Pin To Net: NetName=NetBuck2_3 Pin=Buck2-3
+Added Pin To Net: NetName=NetBuck2_3 Pin=Buck2-3.1
+Added Pin To Net: NetName=NetBuck2_3 Pin=D2-1
+Added Pin To Net: NetName=NetBuck2_3 Pin=L2-1
+Added Net: Name=NetBuck2_3
+Added Pin To Net: NetName=NetBuck2_4 Pin=Buck2-4
+Added Pin To Net: NetName=NetBuck2_4 Pin=C9-2
+Added Net: Name=NetBuck2_4
+Added Pin To Net: NetName=NetBuck3_2 Pin=Buck3-2
+Added Pin To Net: NetName=NetBuck3_2 Pin=R5-2
+Added Pin To Net: NetName=NetBuck3_2 Pin=R6-2
+Added Net: Name=NetBuck3_2
+Added Pin To Net: NetName=NetBuck3_3 Pin=Buck3-3
+Added Pin To Net: NetName=NetBuck3_3 Pin=Buck3-3.1
+Added Pin To Net: NetName=NetBuck3_3 Pin=D3-1
+Added Pin To Net: NetName=NetBuck3_3 Pin=L3-1
+Added Net: Name=NetBuck3_3
+Added Pin To Net: NetName=NetBuck3_4 Pin=Buck3-4
+Added Pin To Net: NetName=NetBuck3_4 Pin=C14-2
+Added Net: Name=NetBuck3_4
+Added Pin To Net: NetName=NetBuck4_2 Pin=Buck4-2
+Added Pin To Net: NetName=NetBuck4_2 Pin=R7-2
+Added Pin To Net: NetName=NetBuck4_2 Pin=R8-2
+Added Net: Name=NetBuck4_2
+Added Pin To Net: NetName=NetBuck4_3 Pin=Buck4-3
+Added Pin To Net: NetName=NetBuck4_3 Pin=Buck4-3.1
+Added Pin To Net: NetName=NetBuck4_3 Pin=D4-1
+Added Pin To Net: NetName=NetBuck4_3 Pin=L4-1
+Added Net: Name=NetBuck4_3
+Added Pin To Net: NetName=NetBuck4_4 Pin=Buck4-4
+Added Pin To Net: NetName=NetBuck4_4 Pin=C19-2
+Added Net: Name=NetBuck4_4
+Added Pin To Net: NetName=NetBuck5_2 Pin=Buck5-2
+Added Pin To Net: NetName=NetBuck5_2 Pin=R9-2
+Added Pin To Net: NetName=NetBuck5_2 Pin=R10-2
+Added Net: Name=NetBuck5_2
+Added Pin To Net: NetName=NetBuck5_3 Pin=Buck5-3
+Added Pin To Net: NetName=NetBuck5_3 Pin=Buck5-3.1
+Added Pin To Net: NetName=NetBuck5_3 Pin=D5-1
+Added Pin To Net: NetName=NetBuck5_3 Pin=L5-1
+Added Net: Name=NetBuck5_3
+Added Pin To Net: NetName=NetBuck5_4 Pin=Buck5-4
+Added Pin To Net: NetName=NetBuck5_4 Pin=C24-2
+Added Net: Name=NetBuck5_4
+Added Pin To Net: NetName=NetBuck6_2 Pin=Buck6-2
+Added Pin To Net: NetName=NetBuck6_2 Pin=R11-2
+Added Pin To Net: NetName=NetBuck6_2 Pin=R12-2
+Added Net: Name=NetBuck6_2
+Added Pin To Net: NetName=NetBuck6_3 Pin=Buck6-3
+Added Pin To Net: NetName=NetBuck6_3 Pin=Buck6-3.1
+Added Pin To Net: NetName=NetBuck6_3 Pin=D6-1
+Added Pin To Net: NetName=NetBuck6_3 Pin=L6-1
+Added Net: Name=NetBuck6_3
+Added Pin To Net: NetName=NetBuck6_4 Pin=Buck6-4
+Added Pin To Net: NetName=NetBuck6_4 Pin=C29-2
+Added Net: Name=NetBuck6_4
+Added Member To Class: ClassName=U_main_power Member=Component Buck1 XL4015
+Added Member To Class: ClassName=U_main_power Member=Component Buck2 XL4015
+Added Member To Class: ClassName=U_main_power_2 Member=Component Buck3 XL4015
+Added Member To Class: ClassName=U_main_power_2 Member=Component Buck4 XL4015
+Added Member To Class: ClassName=U_main_power_3 Member=Component Buck5 XL4015
+Added Member To Class: ClassName=U_main_power_3 Member=Component Buck6 XL4015
+Added Member To Class: ClassName=U_main_power_3 Member=Component J11 header 2.54mm 1x3
+Added Member To Class: ClassName=U_main_power_3 Member=Component J12 header 2.54mm 1x3
+Added Member To Class: ClassName=U_main_power_3 Member=Component J13 header 2.54mm 1x3
+Added Member To Class: ClassName=U_main_power_3 Member=Component J14 header 2.54mm 1x3
+Added Member To Class: ClassName=U_main_power_3 Member=Component J15 header 2.54mm 1x3
+Added Room: Name=U_main_power
+Added Room: Name=U_main_power_2
+Added Room: Name=U_main_power_3
