@@ -12,3 +12,9 @@
 ~$*
 History/
 __Previews/
+
+# Altium logs, reports & project structure
+**/Project Logs for*/
+*.LOG
+*.PrjPcbStructure
+*.Cam
